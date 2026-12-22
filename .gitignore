@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+.pnpm-store/
+dist/
+build/
+coverage/
+.turbo/
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+keystore.properties
+.wrangler/
+.dev.vars
+secrets/
+
+# generated / local
+.DS_Store
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+tmp/
+.local/
+.expo/
+.eas/
+android/.gradle/
+ios/Pods/
+apps/mobile/.expo/

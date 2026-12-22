@@ -1,0 +1,1343 @@
+Log in
+Sign up for free
+
+This is a copy of a shared ChatGPT chat. It won't be added to memory.
+
+Report conversation
+
+Excellent. We will use AIII — Artificial Integrated Investigative Intelligence as the official name of the platform.
+
+The objective is to give your AI development agent a complete technical implementation blueprint, not merely a list of features. The agent should be able to follow it phase by phase, build the application, test each module, and integrate everything into one operational field-investigation platform.
+
+I recommend structuring the project around five principles:
+
+Field intelligence: collect, document and organize information from the field.
+
+Investigation management: manage cases, leads, persons of interest, evidence and investigative activities.
+
+Integrated intelligence: connect information from different sources and identify relevant relationships.
+
+AI assistance: help investigators analyze information, detect inconsistencies and generate reports without inventing facts.
+
+Security and accountability: protect sensitive information, preserve evidence integrity and record every important action.
+
+AIII — Step-by-step development blueprint
+AIII
+
+ARTIFICIAL INTEGRATED INVESTIGATIVE INTELLIGENCE
+
+Field Investigation & Intelligence Platform
+
+Project identity selected
+Phase 1 — Define the application architecture
+
+The application should have four interconnected environments.
+
+1. AIII FIELD
+
+Mobile application for investigators operating in the field
+
+2. AIII INTELLIGENCE CORE
+
+Central database, case management, relationships and intelligence processing
+
+3. AIII AI
+
+Analysis, assistance and reporting
+
+4. AIII COMMAND
+
+Management, supervision and administration
+
+1. AIII FIELD — Mobile application
+
+This is the principal working environment for field investigators.
+
+It must be designed mobile-first, with offline functionality because investigators may work in areas with unreliable internet connectivity.
+
+Main modules:
+
+Module
+
+	
+
+Function
+
+
+
+
+Dashboard
+
+	
+
+Daily assignments and investigation overview
+
+
+
+
+My Cases
+
+	
+
+Assigned and active investigations
+
+
+
+
+New Observation
+
+	
+
+Record field observations
+
+
+
+
+Persons
+
+	
+
+Register and identify persons relevant to a case
+
+
+
+
+Organizations
+
+	
+
+Register companies, institutions and groups
+
+
+
+
+Locations
+
+	
+
+Document relevant places
+
+
+
+
+Evidence
+
+	
+
+Register photographs, videos, audio and documents
+
+
+
+
+Interviews
+
+	
+
+Record authorized interviews and statements
+
+
+
+
+Activities
+
+	
+
+Maintain a chronological activity log
+
+
+
+
+Reports
+
+	
+
+Prepare and submit investigation reports
+
+
+
+
+Tasks
+
+	
+
+Follow-up actions and deadlines
+
+
+
+
+Notifications
+
+	
+
+Assignment updates and alerts
+
+Important: Every observation must distinguish between a verified fact, an allegation, an investigator's interpretation and an unverified lead.
+
+2. AIII INTELLIGENCE CORE — Central system
+
+This is the heart of AIII.
+
+It should connect information without automatically assuming that two records referring to similar names or people represent the same entity.
+
+Core functions:
+
+Centralized case database.
+
+Person and organization registry.
+
+Evidence registry.
+
+Geographical information.
+
+Relationship mapping.
+
+Case timelines.
+
+Search across authorized records.
+
+Duplicate detection.
+
+Cross-case intelligence.
+
+Audit history.
+
+The system should support multiple investigators working on the same case with appropriate permissions.
+
+3. AIII AI — Artificial intelligence assistant
+
+The AI should function as an investigative assistant, not an autonomous investigator.
+
+It should be capable of:
+
+Summarizing case files.
+
+Analyzing uploaded documents.
+
+Extracting names, dates, addresses and organizations.
+
+Identifying inconsistencies between statements.
+
+Detecting duplicated records.
+
+Connecting potentially related information.
+
+Building chronological timelines.
+
+Preparing preliminary reports.
+
+Suggesting unanswered investigative questions.
+
+Translating documents and statements.
+
+Answering questions about the information contained in an authorized case file.
+
+Every AI conclusion must be traceable to its source.
+
+For example:
+
+Example: AI-generated intelligence observation
+
+Unverified connection
+
+Finding: Two records contain the same company name.
+
+Source A: Interview dated 12 December.
+
+Source B: Document registered on 15 December.
+
+AI assessment: Potential relationship requiring verification.
+
+Confidence: Not established.
+
+Recommended action: Verify the company's identity and legal registration.
+
+The AI must never convert a possible relationship into an established fact.
+
+4. AIII COMMAND — Management dashboard
+
+The administrative environment should allow authorized supervisors to:
+
+Create and assign investigations.
+
+Manage investigators and teams.
+
+Define access permissions.
+
+Monitor case progress.
+
+Review submitted reports.
+
+Approve or reject reports.
+
+Monitor evidence handling.
+
+View investigation activity.
+
+Generate operational statistics.
+
+Manage organizations and departments.
+
+Review security and audit events.
+
+Phase 2 — Define the database
+
+The agent should establish the database structure before building the user interface.
+
+Recommended principal entities:
+
+Database entity
+
+	
+
+Purpose
+
+
+
+
+users
+
+	
+
+User accounts
+
+
+
+
+organizations
+
+	
+
+Institutions and investigative organizations
+
+
+
+
+teams
+
+	
+
+Investigator teams
+
+
+
+
+cases
+
+	
+
+Investigation records
+
+
+
+
+case_assignments
+
+	
+
+Investigator assignments
+
+
+
+
+persons
+
+	
+
+People appearing in investigations
+
+
+
+
+organizations_of_interest
+
+	
+
+Companies and institutions under examination
+
+
+
+
+locations
+
+	
+
+Relevant geographical locations
+
+
+
+
+observations
+
+	
+
+Field observations
+
+
+
+
+interviews
+
+	
+
+Interview records
+
+
+
+
+statements
+
+	
+
+Individual statements
+
+
+
+
+evidence
+
+	
+
+Evidence metadata
+
+
+
+
+evidence_versions
+
+	
+
+Version and integrity history
+
+
+
+
+relationships
+
+	
+
+Links between records
+
+
+
+
+activities
+
+	
+
+Chronological investigation history
+
+
+
+
+tasks
+
+	
+
+Assigned investigative actions
+
+
+
+
+reports
+
+	
+
+Investigation reports
+
+
+
+
+ai_analyses
+
+	
+
+AI-generated analyses and references
+
+
+
+
+audit_logs
+
+	
+
+Immutable audit history
+
+Every principal record should have:
+
+Unique UUID.
+
+Organization ownership.
+
+Creation date and modification date.
+
+Creator identity.
+
+Access classification.
+
+Status.
+
+Source attribution, where applicable.
+
+The agent must also implement database-level tenant isolation so that one organization cannot access another organization's investigations.
+
+Phase 3 — Build the application interface
+
+The interface should be professional, discreet and operational rather than visually overloaded.
+
+ 
+ 
+ 
+18
+ 
+
+Recommended navigation:
+
+Mobile application
+
+Home
+
+Cases
+
+Register
+
+Intelligence
+
+Profile
+
+The Register button should open a quick-entry menu for observations, persons, locations, evidence and interviews.
+
+Desktop dashboard
+
+Overview
+
+Investigations
+
+Intelligence database
+
+Evidence management
+
+Reports
+
+AI assistant
+
+Personnel
+
+Administration
+
+Audit and security
+
+Phase 4 — Develop the investigation workflow
+
+The entire application should follow a consistent workflow.
+
+mermaid
+
+flowchart TD
+    A[Create Investigation] --> B[Assign Investigators]
+    B --> C[Field Data Collection]
+    C --> D[Register Observations]
+    D --> E[Attach Evidence]
+    E --> F[Validate and Classify Information]
+    F --> G[Central Intelligence Database]
+    G --> H[AI-Assisted Analysis]
+    H --> I[Investigator Reviews Findings]
+    I --> J[Prepare Investigation Report]
+    J --> K[Supervisor Review]
+    K --> L[Close or Continue Investigation]
+
+
+Each stage must have clear statuses, timestamps and responsible users.
+
+A case should never be automatically closed because an AI analysis is complete.
+
+Phase 5 — Evidence management
+
+This is one of the most important technical components.
+
+The agent must build an evidence management system that supports:
+
+Photographs.
+
+Video recordings.
+
+Audio recordings.
+
+PDF documents.
+
+Office documents.
+
+Scanned documents.
+
+Other authorized digital files.
+
+For every evidence item, preserve:
+
+Original file.
+
+SHA-256 cryptographic hash.
+
+Uploading investigator.
+
+Date and time of acquisition.
+
+Source and acquisition circumstances.
+
+Associated investigation.
+
+Evidence classification.
+
+Access history.
+
+Every transfer or custody event.
+
+Original evidence must never be silently overwritten or modified. Annotations, redactions and AI-generated derivatives must be stored separately.
+
+For legal and evidentiary reliability, record the chain of custody and distinguish original acquisition metadata from subsequently entered information.
+
+Phase 6 — Security architecture
+
+AIII will potentially contain extremely sensitive investigative information. Security must be designed before deployment, not added afterwards.
+
+Mandatory requirements:
+
+Role-based access control (RBAC).
+
+Multi-factor authentication.
+
+Encryption in transit and at rest.
+
+Secure session management.
+
+Organization-level data isolation.
+
+Restricted evidence downloads.
+
+Device/session revocation.
+
+Detailed audit logging.
+
+Encrypted offline storage.
+
+Automatic synchronization controls.
+
+Backup and disaster recovery.
+
+Data retention and deletion policies.
+
+The AI provider must not receive an entire case database by default. Only the minimum authorized information necessary for a particular analysis should be sent.
+
+The system must also prevent unauthorized facial recognition, covert tracking, bulk personal-data harvesting and automated determinations of guilt or suspicion.
+
+Phase 7 — Offline-first operation
+
+Because this is a field application, offline functionality should be a core feature.
+
+The investigator must be able to:
+
+Open previously downloaded assignments.
+
+Create observations without internet.
+
+Register persons and locations.
+
+Capture photographs and documents.
+
+Prepare interview records.
+
+Save draft reports.
+
+Queue changes for synchronization.
+
+When connectivity returns:
+
+The application authenticates the user.
+
+It synchronizes queued records.
+
+It checks for conflicts.
+
+It preserves the original timestamps and authorship.
+
+It reports synchronization failures.
+
+It never silently overwrites another investigator's work.
+
+Use a local encrypted database, such as SQLite with SQLCipher, or an equivalent secure mobile-storage solution.
+
+Phase 8 — Recommended technical stack
+
+Given the Cloudflare-oriented development environment used in your other projects, I would propose the following architecture for AIII.
+
+AIII technical infrastructure
+ 
+
+Cloudflare Pages
+
+Web application and administrative dashboard
+
+ 
+
+Cloudflare Workers
+
+Backend APIs, business logic and authorization
+
+ 
+
+Cloudflare D1
+
+Relational application database, subject to scale and isolation requirements
+
+ 
+
+Cloudflare R2
+
+Evidence files, documents and media storage
+
+ 
+
+Workers AI / AI provider abstraction
+
+AI analysis and document processing
+
+ 
+
+Cloudflare Access / Zero Trust
+
+Additional infrastructure access protection
+
+Additional components:
+
+Component
+
+	
+
+Recommended technology
+
+
+
+
+Mobile application
+
+	
+
+React Native / Expo
+
+
+
+
+Desktop application
+
+	
+
+React / TypeScript
+
+
+
+
+Backend
+
+	
+
+TypeScript Workers
+
+
+
+
+Database migrations
+
+	
+
+Version-controlled SQL
+
+
+
+
+Offline database
+
+	
+
+Encrypted SQLite
+
+
+
+
+Maps
+
+	
+
+MapLibre
+
+
+
+
+Evidence integrity
+
+	
+
+SHA-256
+
+
+
+
+API documentation
+
+	
+
+OpenAPI
+
+
+
+
+Testing
+
+	
+
+Vitest + Playwright
+
+Important architecture decision: D1 should not automatically be assumed to be sufficient for every deployment. Evaluate PostgreSQL or another suitable relational database if the project requires advanced querying, high concurrency or more demanding multi-tenant controls. Likewise, R2 object storage does not by itself provide a complete evidence custody system.
+
+The AI layer must be provider-independent. AIII should be able to change models without rewriting its investigation modules.
+
+Phase 9 — API development
+
+The agent should implement a documented REST API.
+
+Suggested endpoints:
+
+Endpoint
+
+	
+
+Operation
+
+
+
+
+/api/auth
+
+	
+
+Authentication
+
+
+
+
+/api/users
+
+	
+
+User management
+
+
+
+
+/api/cases
+
+	
+
+Investigation management
+
+
+
+
+/api/persons
+
+	
+
+Person registry
+
+
+
+
+/api/organizations
+
+	
+
+Organization registry
+
+
+
+
+/api/observations
+
+	
+
+Field observations
+
+
+
+
+/api/interviews
+
+	
+
+Interview management
+
+
+
+
+/api/evidence
+
+	
+
+Evidence management
+
+
+
+
+/api/locations
+
+	
+
+Location records
+
+
+
+
+/api/relationships
+
+	
+
+Intelligence relationships
+
+
+
+
+/api/tasks
+
+	
+
+Task management
+
+
+
+
+/api/reports
+
+	
+
+Reports
+
+
+
+
+/api/ai/analyze
+
+	
+
+AI analysis
+
+
+
+
+/api/sync
+
+	
+
+Offline synchronization
+
+
+
+
+/api/audit
+
+	
+
+Audit events
+
+All endpoints must enforce authentication, authorization, validation, rate limits and organization isolation on the server. Hiding a button in the interface is not an authorization mechanism.
+
+Phase 10 — AI intelligence engine
+
+This is where AIII should distinguish itself from an ordinary case-management application.
+
+Build the AI system in successive capabilities:
+
+AI module
+
+	
+
+Capability
+
+
+
+
+Document Intelligence
+
+	
+
+Read and extract document information
+
+
+
+
+Entity Extraction
+
+	
+
+Identify names, dates, companies and places
+
+
+
+
+Timeline Intelligence
+
+	
+
+Organize events chronologically
+
+
+
+
+Relationship Intelligence
+
+	
+
+Identify possible links between records
+
+
+
+
+Contradiction Analysis
+
+	
+
+Flag conflicting information
+
+
+
+
+Report Assistant
+
+	
+
+Draft structured investigation reports
+
+
+
+
+Search Assistant
+
+	
+
+Answer questions using authorized case information
+
+
+
+
+Translation
+
+	
+
+Translate supported languages
+
+
+
+
+Intelligence Briefing
+
+	
+
+Produce concise case summaries
+
+Use retrieval-augmented generation (RAG) to retrieve relevant records and documents rather than relying on the model's general knowledge.
+
+Every generated answer should provide:
+
+Source record ID.
+
+Document reference and page, where available.
+
+Supporting quotation or extracted passage.
+
+Analysis date.
+
+AI model identification.
+
+Clear distinction between evidence and inference.
+
+An investigator must review and approve every substantive AI-generated report before it becomes an official investigation document.
+
+Phase 11 — Testing and quality assurance
+
+The agent must not proceed directly from coding to deployment.
+
+Required testing:
+
+Test
+
+	
+
+Acceptance criterion
+
+
+
+
+Authentication
+
+	
+
+Unauthorized access rejected
+
+
+
+
+Organization isolation
+
+	
+
+No cross-organization data leakage
+
+
+
+
+Permissions
+
+	
+
+Each role can perform only authorized actions
+
+
+
+
+Offline mode
+
+	
+
+Records survive app closure and restart
+
+
+
+
+Synchronization
+
+	
+
+No silent loss or overwriting
+
+
+
+
+Evidence integrity
+
+	
+
+SHA-256 verification succeeds
+
+
+
+
+Audit logs
+
+	
+
+Critical actions are recorded
+
+
+
+
+AI accuracy
+
+	
+
+Sources are traceable and unsupported claims flagged
+
+
+
+
+Performance
+
+	
+
+Main operations remain responsive under expected load
+
+
+
+
+Recovery
+
+	
+
+Backup restoration verified
+
+Also perform security testing, dependency scanning, penetration testing and a review of the data-protection requirements in the jurisdictions where AIII will operate.
+
+Phase 12 — Deployment
+
+Deploy in controlled stages:
+
+Development environment.
+
+Internal testing environment.
+
+Pilot with a small authorized investigator team.
+
+Security and operational review.
+
+Production deployment.
+
+Controlled feature updates.
+
+The production environment must use separate credentials, databases, storage buckets and AI configuration from development.
+
+Do not populate production with real investigative data until security controls have been tested and approved.
+
+Development execution schedule
+
+I recommend dividing the implementation into ten development milestones.
+
+AIII implementation roadmap
+
+Suggested sequence, not fixed calendar estimates.
+
+01
+
+Architecture and specifications
+
+Data model, roles, workflows, API contracts
+
+02
+
+Infrastructure
+
+Cloudflare environments, authentication, database and storage
+
+03
+
+User interface
+
+Mobile application and desktop dashboard
+
+04
+
+Case management
+
+Cases, assignments, tasks and teams
+
+05
+
+Field operations
+
+Observations, persons, interviews and locations
+
+06
+
+Evidence management
+
+File uploads, hashes, custody and access controls
+
+07
+
+Offline synchronization
+
+Local database, synchronization and conflict resolution
+
+08
+
+AI intelligence
+
+Document analysis, RAG, relationships and reports
+
+09
+
+Security and testing
+
+Integration, security and acceptance testing
+
+10
+
+Pilot and production
+
+Deployment, monitoring and documentation
+
+Development rules for the AI agent
+
+The following instructions should be treated as mandatory:
+
+Do not attempt to build the entire application in one generation.
+
+Do not replace existing working modules without first inspecting them.
+
+Build one milestone at a time.
+
+Maintain a central architecture document.
+
+Maintain a database schema and migration history.
+
+Document every API endpoint.
+
+Use reusable components and services.
+
+Never hardcode credentials or API keys.
+
+Never use fabricated investigative records as real production data.
+
+Never allow AI to modify original evidence.
+
+Never allow AI to make final investigative decisions.
+
+Write automated tests for every important module.
+
+Verify each milestone before starting the next.
+
+Maintain a changelog and deployment rollback procedure.
+
+Final deliverable for your development agent
+
+I recommend creating a master project document called:
+
+AIII_MASTER_DEVELOPMENT_BLUEPRINT.md
+
+It should contain:
+
+Product vision and objectives.
+
+Functional specifications.
+
+Technical architecture.
+
+Database schema.
+
+API specifications.
+
+UI/UX requirements.
+
+Security requirements.
+
+AI operating instructions.
+
+Development milestones.
+
+Acceptance tests.
+
+Deployment instructions.
+
+The agent should treat this document as the project's source of truth. Any architectural change must be documented before implementation.
+
+One important point before finalizing the specification
+
+I could access the shared ChatGPT URL, but it only exposed the generic sharing page, not the actual conversation contents. Therefore, this is a proposed technical blueprint, not yet a verified transcription of all the decisions in that discussion.
+
+Please paste the conversation here or provide an export of it. I can then reconcile the original concept with this blueprint and produce the definitive, detailed master document for your coding agent, without accidentally omitting features you already decided upon.
+
+The objective is to build AIII as a coherent investigative intelligence system, not simply another field data collection application.
+
+ChatGPT is AI and can make mistakes.
+
+New chat
+Images
+Shopping
+Plugins
+See plans and pricing
+Help
+Deep research
+Settings
+Get responses tailored to you
+
+Log in to get answers based on saved chats, plus create images and upload files.
+
+Log in
+AIII development blueprint
+Want a concise recap of this platform blueprint?
+Recap blueprint
+Chat with ChatGPT
