@@ -17,9 +17,10 @@ archived as a reference only.
 ## Start here
 
 1. [AIII_MASTER_DEVELOPMENT_BLUEPRINT.md](AIII_MASTER_DEVELOPMENT_BLUEPRINT.md) — the source of truth for product, architecture, data model, roles, workflows, API contracts, security, AI rules, milestones and deployment.
-2. [docs/adr/](docs/adr/) — architecture decision records; read these before changing the architecture.
-3. [CHANGELOG.md](CHANGELOG.md) — project history.
-4. [docs/sources/](docs/sources/) — the shared plan text and provenance.
+2. [Milestone 01 review gate](docs/milestone-01-review.md).
+3. [docs/adr/](docs/adr/) — architecture decision records; read these before changing the architecture.
+4. [CHANGELOG.md](CHANGELOG.md) — project history.
+5. [docs/sources/](docs/sources/) — the shared plan text and provenance.
 
 ## Decisions needing Milestone 01 review
 
