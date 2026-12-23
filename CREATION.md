@@ -2,6 +2,7 @@
 
 **Name:** AIII — **Artificial Integrated Investigative Intelligence**
 **Owner / author:** Clément Bongola — Bongola Apps (Kinshasa, Democratic Republic of the Congo)
+**GitHub account:** `clemenb` — confirmed by Clément on 23 December 2026 (repository: https://github.com/clemenb/aiii)
 **Working name retained (Clément's decision):** 22 December 2026, evening (Kinshasa, UTC+1)
 **Name frozen and first published:** 23 December 2026
 **First public, dated record:** this repository — first public push 23 December 2026 at 10:16:46 UTC
@@ -31,6 +32,9 @@ in the singular. This matches the logo lockup and the M01 blueprint.
 
 - Files: `brand/aiii-logo.png` (transparent wordmark + descriptor, 932×278) and
   `brand/aiii-logo-on-dark.png` (preview on a dark plate).
+- Clément's refonte (23/12): transparent wordmark 943×308 (`AIII_logo_transparent.png`),
+  detective line art 768×768 (`Sherlock_transparent.png`), dark variant 943×308;
+  brand mockup `brand/AIII-brand-mockup-1600x1410.png` (desktop hero, app icon, mobile splash).
 - SHA-256 of `brand/aiii-logo.png`: `1e554fc9c0508af4302738df517818067077b30951d1a650bd7c4ce0b9a00634`.
 - A later, final graphic logo (Gemini render) may replace this reference lockup; the date of
   this first publication stays.
