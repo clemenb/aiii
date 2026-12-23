@@ -2,8 +2,9 @@
 
 **Name:** AIII — **Artificial Integrated Investigative Intelligence**
 **Owner / author:** Clément Bongola — Bongola Apps (Kinshasa, Democratic Republic of the Congo)
-**Working name adopted:** 23 December 2026 (Kinshasa, UTC+1)
-**First public, dated record:** this repository — first public commit 23 December 2026
+**Working name retained (Clément's decision):** 22 December 2026, evening (Kinshasa, UTC+1)
+**Name frozen and first published:** 23 December 2026
+**First public, dated record:** this repository — first public push 23 December 2026 at 10:16:46 UTC
 **Official page (dated):** https://aiii.bongola-apps.xyz/
 
 ## What this is
@@ -19,10 +20,12 @@ in the singular. This matches the logo lockup and the M01 blueprint.
 
 - **22 December 2026** — the product study and plan are handed to the team; phone produces the
   gap analysis of the earlier SureLock prototype and the AIII M01 architecture blueprint.
-- **22–23 December 2026** — Clément retains **AIII** as the project name (a working identity,
-  chosen knowingly; formal trademark clearance remains to be done).
+- **22 December 2026 (evening, Kinshasa)** — Clément retains **AIII** as the project name (a working
+  identity, chosen knowingly; formal trademark clearance remains to be done).
 - **23 December 2026** — name frozen, logo v1 selected, public creation record opened:
-  this repository and https://aiii.bongola-apps.xyz/. Nothing is back-dated.
+  this repository (first public push 10:16:46 UTC) and https://aiii.bongola-apps.xyz/creation.
+  Nothing is back-dated: the M01 commits were authored on 22 December 22:36 UTC and made
+  public on 23 December.
 
 ## Logo (v1)
 

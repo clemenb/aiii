@@ -47,7 +47,7 @@ function html(){
 <p class="date">Created <strong>23 December 2026</strong> · official dated record of the name and logo</p>
 <h2>Now</h2>
 <div class="now"><ul>
-<li><strong>AIII</strong> is a new investigation intelligence platform in development: an assistant for investigators, with human review — never an autonomous judge.</li>
+<li><strong>AIII</strong> is a new investigation intelligence platform in development: <strong>the AI leads the investigation</strong> — competing hypotheses, evidence for and against, contradictions, questions, a narrative report. <strong>A human validates</strong>; the AI never makes an official decision or accusation.</li>
 <li><strong>Milestone 01</strong> — architecture, specifications and 8 ADRs — is published in the public repository.</li>
 <li><strong>Next:</strong> M01 review &amp; sign-off, then hardening of the prototype (consent, safety, data protection, cost ledger).</li>
 <li>This is a <strong>working identity</strong>: no public product yet, no real case data.</li>
