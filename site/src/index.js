@@ -4,6 +4,7 @@ const CREATED = "2026-12-23";
 const NOW = {
   name: "AIII — Artificial Integrated Investigative Intelligence",
   created: CREATED,
+  name_retained: "2026-12-22",
   status: "working identity — in development; not yet a public product",
   milestones: {
     M01: "Architecture & specifications — published in the public repository (commits 60dda6a, cc01f88)",
