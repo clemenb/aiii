@@ -2,6 +2,8 @@
 
 > **Creation record:** working name adopted 23 December 2026 · public dated record: this repository and https://aiii.bongola-apps.xyz/ · see [CREATION.md](CREATION.md).
 
+> **Status (23 December 2026):** app-first — the L2 Android milestone **0.4.5 / vc16** is archived (signed, tested, **not published**); **L3 — Product Completion** is in progress (encrypted native storage, attachments, OCR, external research, Detective Board, real multi-agents, FR/EN then six more languages). M01 remains the professional architecture target; M02 is not open. The dated creation record and the logo are on https://aiii.bongola-apps.xyz/creation (logo v2 adopted 23 December 2026; logo v1 preserved in history).
+
 # AIII Platform
 
 **Artificial Integrated Investigative Intelligence — Field Investigation & Intelligence Platform**
