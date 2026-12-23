@@ -61,7 +61,7 @@ export default {
     const url = new URL(request.url);
     if (url.pathname === "/logo.png") return new Response(logoBytes(), {headers:{"content-type":"image/png","cache-control":"public, max-age=3600"}});
     if (url.pathname === "/now.json") return Response.json({...NOW, proof: "https://github.com/clemenb/aiii", logo_sha256: "1e554fc9c0508af4302738df517818067077b30951d1a650bd7c4ce0b9a00634", served_at: new Date().toISOString()});
-    if (url.pathname === "/" || url.pathname === "/index.html" || url.pathname === "/now") return new Response(html(), {headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=300"}});
+    if (url.pathname === "/" || url.pathname === "/index.html" || url.pathname === "/now" || url.pathname === "/creation") return new Response(html(), {headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=300"}});
     return new Response("Not found", {status:404});
   }
 };
