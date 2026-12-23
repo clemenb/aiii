@@ -1,3 +1,7 @@
+# AIII — Artificial Integrated Investigative Intelligence
+
+> **Creation record:** working name adopted 23 December 2026 · public dated record: this repository and https://aiii.bongola-apps.xyz/ · see [CREATION.md](CREATION.md).
+
 # AIII Platform
 
 **Artificial Integrated Investigative Intelligence — Field Investigation & Intelligence Platform**
