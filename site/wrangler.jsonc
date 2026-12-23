@@ -3,5 +3,6 @@
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "observability": { "enabled": true },
+  "r2_buckets": [ { "binding": "REPORTS", "bucket_name": "aiii-reports" } ],
   "routes": [ { "pattern": "aiii.bongola-apps.xyz", "custom_domain": true } ]
 }
